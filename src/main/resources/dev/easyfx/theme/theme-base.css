@@ -1,0 +1,173 @@
+.root {
+    -fx-font-family: "Segoe UI", "Inter", system-ui;
+    -fx-font-size: 13px;
+    -fx-background-color: -fx-bg-app;
+    -fx-text-fill: -fx-text-primary;
+
+    -fx-accent: -fx-brand-accent;
+    -fx-accent-hover: -fx-brand-accent-hover;
+    -fx-accent-soft: -fx-brand-accent-soft;
+    -fx-accent-fg: -fx-brand-accent-fg;
+}
+
+.app-shell { -fx-background-color: -fx-bg-app; }
+.app-header {
+    -fx-padding: 10px 20px;
+    -fx-spacing: 12px;
+    -fx-background-color: -fx-bg-surface;
+    -fx-border-color: transparent transparent -fx-border-base transparent;
+    -fx-border-width: 0 0 1 0;
+}
+.app-sidebar {
+    -fx-padding: 14px 10px;
+    -fx-pref-width: 228px;
+    -fx-min-width: 228px;
+    -fx-background-color: -fx-bg-sidebar;
+    -fx-border-color: transparent -fx-border-base transparent transparent;
+    -fx-border-width: 0 1 0 0;
+}
+.nav-section-title {
+    -fx-padding: 12px 10px 4px 10px;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-muted;
+}
+.nav-button {
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 8px 12px;
+    -fx-background-color: transparent;
+    -fx-background-radius: 7px;
+    -fx-text-fill: -fx-text-secondary;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+}
+.nav-button:hover { -fx-background-color: -fx-bg-subtle; -fx-text-fill: -fx-text-primary; }
+.nav-button.nav-item-active {
+    -fx-background-color: -fx-accent-soft;
+    -fx-text-fill: -fx-accent-fg;
+    -fx-font-weight: bold;
+}
+
+.page-container { -fx-spacing: 16px; -fx-background-color: transparent; }
+.page-header { -fx-alignment: CENTER_LEFT; -fx-spacing: 12px; }
+.page-title, .title-2 {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-primary;
+}
+.section-title { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: -fx-text-primary; }
+.card, .content-card, .form-surface {
+    -fx-background-color: -fx-bg-surface;
+    -fx-background-radius: 12px;
+    -fx-border-color: -fx-border-base;
+    -fx-border-radius: 12px;
+    -fx-border-width: 1px;
+    -fx-padding: 16px;
+    -fx-spacing: 12px;
+    -fx-effect: dropshadow(gaussian, -fx-shadow-color, 10, 0, 0, 2);
+}
+
+.btn-primary {
+    -fx-background-color: -fx-accent;
+    -fx-text-fill: -fx-brand-on-accent;
+    -fx-font-weight: 600;
+    -fx-background-radius: 8px;
+    -fx-padding: 7px 14px;
+    -fx-cursor: hand;
+}
+.btn-primary:hover { -fx-background-color: -fx-accent-hover; }
+.btn-secondary {
+    -fx-background-color: -fx-bg-surface;
+    -fx-text-fill: -fx-text-primary;
+    -fx-border-color: -fx-border-base;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-font-weight: 600;
+    -fx-padding: 7px 12px;
+    -fx-cursor: hand;
+}
+.btn-secondary:hover { -fx-background-color: -fx-bg-subtle; }
+.btn-danger {
+    -fx-background-color: -fx-danger;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 7px 14px;
+    -fx-font-weight: 600;
+    -fx-cursor: hand;
+}
+.btn-danger:hover { -fx-background-color: derive(-fx-danger, -12%); }
+
+.filter-bar { -fx-alignment: CENTER_LEFT; -fx-spacing: 10px; }
+.form-actions, .action-toolbar {
+    -fx-spacing: 8px;
+    -fx-padding: 10px 0 0 0;
+    -fx-border-color: -fx-border-subtle transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+.text-field, .password-field, .combo-box-base, .date-picker {
+    -fx-min-height: 34px;
+    -fx-background-radius: 8px;
+    -fx-border-radius: 8px;
+}
+
+.table-view {
+    -fx-background-color: -fx-bg-surface;
+    -fx-background-radius: 10px;
+    -fx-border-color: -fx-border-base;
+    -fx-border-radius: 10px;
+    -fx-padding: 0;
+}
+.table-view .column-header-background { -fx-background-color: -fx-bg-subtle; }
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent transparent -fx-border-base transparent;
+    -fx-border-width: 0 0 1 0;
+}
+.table-view .column-header .label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -fx-text-secondary;
+    -fx-padding: 6px 8px;
+}
+.table-cell { -fx-text-fill: -fx-text-primary; -fx-border-color: transparent; -fx-padding: 4px 8px; }
+.table-row-cell {
+    -fx-cell-size: 38px;
+    -fx-background-color: -fx-bg-surface;
+    -fx-border-color: transparent transparent -fx-border-subtle transparent;
+    -fx-border-width: 0 0 1 0;
+}
+.table-row-cell:filled:hover { -fx-background-color: -fx-row-hover; }
+.table-row-cell:filled:selected { -fx-background-color: -fx-row-selected; }
+.numeric-cell { -fx-font-family: "Consolas", "Segoe UI", monospace; -fx-alignment: CENTER-RIGHT; }
+
+.status-badge {
+    -fx-padding: 3px 10px;
+    -fx-background-radius: 999px;
+    -fx-border-radius: 999px;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+.status-success { -fx-background-color: -fx-success-soft; -fx-text-fill: -fx-success-fg; }
+.status-warning { -fx-background-color: -fx-warning-soft; -fx-text-fill: -fx-warning-fg; }
+.status-danger { -fx-background-color: -fx-danger-soft; -fx-text-fill: -fx-danger-fg; }
+.text-muted { -fx-text-fill: -fx-text-muted; }
+.text-secondary { -fx-text-fill: -fx-text-secondary; }
+
+.button:focused, .toggle-button:focused, .text-field:focused, .password-field:focused,
+.combo-box-base:focused, .date-picker:focused, .check-box:focused, .table-view:focused {
+    -fx-effect: dropshadow(gaussian, -fx-accent, 5, 0.25, 0, 0);
+}
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.dialog-pane { -fx-background-color: -fx-bg-surface; -fx-padding: 16px; }
+.dialog-pane > .header-panel { -fx-background-color: -fx-bg-surface; }
+.dialog-pane > .content.label { -fx-text-fill: -fx-text-primary; }
+
+.density-compact .table-row-cell { -fx-cell-size: 34px; }
+.density-compact .text-field, .density-compact .combo-box-base,
+.density-compact .date-picker, .density-compact .button { -fx-min-height: 32px; }
+.density-comfortable .table-row-cell { -fx-cell-size: 44px; }
+.density-comfortable .text-field, .density-comfortable .combo-box-base,
+.density-comfortable .date-picker, .density-comfortable .button { -fx-min-height: 40px; }
+.density-comfortable .card, .density-comfortable .content-card,
+.density-comfortable .form-surface { -fx-padding: 20px; }

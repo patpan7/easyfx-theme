@@ -1,0 +1,27 @@
+.root {
+    -fx-bg-app: #0B1120;
+    -fx-bg-surface: #111827;
+    -fx-bg-subtle: #1E293B;
+    -fx-bg-sidebar: #0F172A;
+    -fx-text-primary: #F1F5F9;
+    -fx-text-secondary: #94A3B8;
+    -fx-text-muted: #64748B;
+    -fx-border-base: #1E293B;
+    -fx-border-subtle: #1E293B;
+    -fx-shadow-color: rgba(0, 0, 0, 0.35);
+    -fx-row-hover: rgba(148, 163, 184, 0.06);
+    -fx-row-selected: #172554;
+
+    -fx-success: #22C55E;
+    -fx-success-soft: rgba(22, 163, 74, 0.18);
+    -fx-success-fg: #4ADE80;
+    -fx-warning: #F59E0B;
+    -fx-warning-soft: rgba(217, 119, 6, 0.18);
+    -fx-warning-fg: #FBBF24;
+    -fx-danger: #EF4444;
+    -fx-danger-soft: rgba(220, 38, 38, 0.18);
+    -fx-danger-fg: #F87171;
+    -fx-info: #38BDF8;
+    -fx-info-soft: rgba(2, 132, 199, 0.18);
+    -fx-info-fg: #38BDF8;
+}
