@@ -6,7 +6,7 @@
 
     <groupId>dev.easyfx</groupId>
     <artifactId>easyfx-theme</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
     <name>EasyFX Theme</name>
     <description>Reusable JavaFX theme foundation with per-application brand colors.</description>
 

@@ -16,7 +16,7 @@ Add the library as a Maven dependency and require its module in a modular JavaFX
 <dependency>
     <groupId>com.github.patpan7</groupId>
     <artifactId>easyfx-theme</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
 </dependency>
 ```
 
@@ -52,7 +52,7 @@ Use [`docs/agent-prompt.md`](docs/agent-prompt.md) when asking a coding agent to
 
 ## Releases
 
-Tag a release such as `0.1.0` and create the matching GitHub release. JitPack builds the Maven artifact from the tag. Consuming applications can update by changing the dependency version.
+Tag a release such as `0.1.1` and create the matching GitHub release. JitPack builds the Maven artifact from the tag. Consuming applications can update by changing the dependency version.
 
 ## Local checks
 
